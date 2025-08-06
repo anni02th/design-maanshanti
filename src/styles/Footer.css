@@ -1,0 +1,37 @@
+.footer {
+  background-color: #6b46c1; /* Purple background */
+  color: white; /* White text */
+  padding: 2rem 1.5rem; /* Padding for the footer */
+  margin-top: 2rem; /* Margin at the top */
+}
+
+.footer h4 {
+  font-size: 1.25rem; /* Font size for headings */
+  font-weight: bold; /* Bold font weight */
+  margin-bottom: 0.5rem; /* Space below headings */
+}
+
+.footer p {
+  margin-bottom: 1rem; /* Space below paragraphs */
+}
+
+.footer a {
+  color: white; /* White link color */
+  text-decoration: none; /* No underline */
+  transition: color 0.3s; /* Smooth color transition */
+}
+
+.footer a:hover {
+  color: #fbd38d; /* Light color on hover */
+}
+
+.footer .social-links {
+  display: flex; /* Flexbox for social links */
+  gap: 1rem; /* Space between links */
+}
+
+.footer .newsletter-form {
+  display: flex; /* Flexbox for newsletter form */
+  flex-direction: column; /* Column layout */
+  gap: 0.5rem; /* Space between form elements */
+}
